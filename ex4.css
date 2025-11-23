@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0f0;
+}
+
+.content {
+    padding: 30px;
+    border-radius: 5px;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+}
+.small, .big {
+    display: none;
+}
+@media only screen and (max-width: 767px) {
+    .content {
+        background-color: #c62063; 
+        color: white;
+    }
+    .small {
+        display: inline;
+    }
+}
+@media only screen and (min-width: 768px) {
+    .content {
+        background-color: #99ff33; 
+        color: black;
+    }
+    .big {
+        display: inline;
+    }
+}
